@@ -77,6 +77,25 @@
           "type": "txt"
         }
       ]
+    },
+    {
+      "id": "testing-python-with-pytest",
+      "title": "Testing Python Programs with pytest",
+      "description": "Write and run automated tests for Python functions using pytest.",
+      "path": "assignments/testing-python-with-pytest",
+      "dueDate": "2026-12-24",
+      "attachments": [
+        {
+          "name": "Calculator Starter Code",
+          "file": "calculator.py",
+          "type": "python"
+        },
+        {
+          "name": "Dependencies",
+          "file": "requirements.txt",
+          "type": "txt"
+        }
+      ]
     }
   ]
 }
